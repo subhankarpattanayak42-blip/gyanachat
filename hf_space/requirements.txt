@@ -1,0 +1,4 @@
+torch>=2.0.0
+tiktoken
+gradio>=4.0
+numpy

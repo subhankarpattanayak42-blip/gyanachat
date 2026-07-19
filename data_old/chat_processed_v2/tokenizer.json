@@ -1,0 +1,16 @@
+{
+  "encoding_name": "gpt2",
+  "base_vocab_size": 50257,
+  "special_tokens": [
+    "<|user|>",
+    "<|assistant|>",
+    "<|end|>",
+    "<|pad|>"
+  ],
+  "special_to_id": {
+    "<|user|>": 50257,
+    "<|assistant|>": 50258,
+    "<|end|>": 50259,
+    "<|pad|>": 50260
+  }
+}

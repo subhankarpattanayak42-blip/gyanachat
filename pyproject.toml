@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "gyanachat"
+version = "0.1.0"
+description = "Tiny transformer LLM for conversational AI"
+readme = "README.md"
+packages = [{include = "gyanachat"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+torch = ">=2.0.0"
+tiktoken = "*"
+numpy = "*"
+tqdm = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

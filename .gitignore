@@ -1,0 +1,42 @@
+# Model checkpoints (too large for git — download separately)
+*.pt
+checkpoints/
+checkpoints_*/
+checkpoints_finetune/
+checkpoints_finetune_old/
+checkpoints_old/
+
+# Data (regeneratable)
+data/raw/*.txt
+data/processed/data.pt
+data/chat_only/data.pt
+data/books_only/data.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment
+.env
+.venv
+venv/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# HF Space local
+hf_space/ckpt.pt
+
+# Logs
+chain.log
+*.log

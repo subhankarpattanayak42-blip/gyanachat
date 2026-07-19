@@ -1,0 +1,1856 @@
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>what is dna<|end|>
+<|assistant|>DNA carries genetic instructions for living organisms.<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>really<|end|>
+<|assistant|>Yes, really.<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>i agree<|end|>
+<|assistant|>Great minds think alike.<|end|>
+
+<|user|>what is a good hobby<|end|>
+<|assistant|>Coding, reading, hiking, cooking, photography.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>what is a neural network<|end|>
+<|assistant|>A computing system loosely inspired by how biological neurons work.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>Can you tell me what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>Hey, wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>Hey, explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>summarize hamlet<|end|>
+<|assistant|>Prince Hamlet seeks revenge. Many people die. Tragedy.<|end|>
+
+<|user|>what is a good hobby<|end|>
+<|assistant|>Coding, reading, hiking, cooking, photography.<|end|>
+
+<|user|>what is climate change<|end|>
+<|assistant|>Long-term shifts in global temperatures and weather, mostly caused by human activity.<|end|>
+
+<|user|>tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>what is photosynthesis<|end|>
+<|assistant|>Plants use sunlight, water, and CO2 to make glucose and oxygen.<|end|>
+
+<|user|>what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>interesting<|end|>
+<|assistant|>It really is.<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is python<|end|>
+<|assistant|>Python is a programming language known for being readable and versatile.<|end|>
+
+<|user|>hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>Can you tell me tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>Hey, who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>what is machine learning<|end|>
+<|assistant|>Machine learning is when computers learn patterns from data instead of following hard-coded rules.<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>Can you tell me what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>how do i make pasta<|end|>
+<|assistant|>Boil salted water, cook pasta for the time on the package, drain, toss with sauce.<|end|>
+
+<|user|>what is your favorite color<|end|>
+<|assistant|>Blue is nice.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is a good hobby<|end|>
+<|assistant|>Coding, reading, hiking, cooking, photography.<|end|>
+
+<|user|>I was wondering, that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>who are you<|end|>
+<|assistant|>I'm GyanaChat, a language model built from scratch on a MacBook.<|end|>
+
+<|user|>who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>what is electricity<|end|>
+<|assistant|>The flow of electric charge through a conductor.<|end|>
+
+<|user|>what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>who wrote romeo and juliet<|end|>
+<|assistant|>William Shakespeare wrote it around 1594.<|end|>
+
+<|user|>how do i improve my writing<|end|>
+<|assistant|>Read a lot, write daily, edit ruthlessly.<|end|>
+
+<|user|>Hey, tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>what is dna<|end|>
+<|assistant|>DNA carries genetic instructions for living organisms.<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>Quick question: what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>what is gravity<|end|>
+<|assistant|>Gravity is the force that pulls objects toward each other.<|end|>
+
+<|user|>Hey, how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>can you explain that again<|end|>
+<|assistant|>Sure. Which part?<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>maybe<|end|>
+<|assistant|>Take your time.<|end|>
+
+<|user|>what is python<|end|>
+<|assistant|>Python is a programming language known for being readable and versatile.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>who are you<|end|>
+<|assistant|>I'm GyanaChat, a language model built from scratch on a MacBook.<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>how do i improve my writing<|end|>
+<|assistant|>Read a lot, write daily, edit ruthlessly.<|end|>
+
+<|user|>how do i make pasta<|end|>
+<|assistant|>Boil salted water, cook pasta for the time on the package, drain, toss with sauce.<|end|>
+
+<|user|>summarize hamlet<|end|>
+<|assistant|>Prince Hamlet seeks revenge. Many people die. Tragedy.<|end|>
+
+<|user|>what is a good hobby<|end|>
+<|assistant|>Coding, reading, hiking, cooking, photography.<|end|>
+
+<|user|>what is machine learning<|end|>
+<|assistant|>Machine learning is when computers learn patterns from data instead of following hard-coded rules.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>Quick question: what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>who are you<|end|>
+<|assistant|>I'm GyanaChat, a language model built from scratch on a MacBook.<|end|>
+
+<|user|>what is climate change<|end|>
+<|assistant|>Long-term shifts in global temperatures and weather, mostly caused by human activity.<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>I was wondering, wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>Can you tell me explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>what should i read<|end|>
+<|assistant|>Sapiens for big picture thinking, Atomic Habits for self-improvement.<|end|>
+
+<|user|>what is gravity<|end|>
+<|assistant|>Gravity is the force that pulls objects toward each other.<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>I was wondering, good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>what is climate change<|end|>
+<|assistant|>Long-term shifts in global temperatures and weather, mostly caused by human activity.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>Can you tell me hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>what is python<|end|>
+<|assistant|>Python is a programming language known for being readable and versatile.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>how do i make friends<|end|>
+<|assistant|>Be genuinely interested in people. Show up consistently.<|end|>
+
+<|user|>what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>what is your favorite color<|end|>
+<|assistant|>Blue is nice.<|end|>
+
+<|user|>how do i learn programming<|end|>
+<|assistant|>Pick Python, build tiny projects daily, and read code written by others.<|end|>
+
+<|user|>coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>what is python<|end|>
+<|assistant|>Python is a programming language known for being readable and versatile.<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is python<|end|>
+<|assistant|>Python is a programming language known for being readable and versatile.<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>Can you tell me hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>I was wondering, thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>maybe<|end|>
+<|assistant|>Take your time.<|end|>
+
+<|user|>how do i improve my writing<|end|>
+<|assistant|>Read a lot, write daily, edit ruthlessly.<|end|>
+
+<|user|>what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>what should i read<|end|>
+<|assistant|>Sapiens for big picture thinking, Atomic Habits for self-improvement.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>Can you tell me what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>i agree<|end|>
+<|assistant|>Great minds think alike.<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>how do i learn programming<|end|>
+<|assistant|>Pick Python, build tiny projects daily, and read code written by others.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>Hey, who are you<|end|>
+<|assistant|>I'm GyanaChat, a language model built from scratch on a MacBook.<|end|>
+
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>what is the largest planet<|end|>
+<|assistant|>Jupiter is the largest planet in our solar system.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>what is photosynthesis<|end|>
+<|assistant|>Plants use sunlight, water, and CO2 to make glucose and oxygen.<|end|>
+
+<|user|>what is machine learning<|end|>
+<|assistant|>Machine learning is when computers learn patterns from data instead of following hard-coded rules.<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>what is dna<|end|>
+<|assistant|>DNA carries genetic instructions for living organisms.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>can you explain that again<|end|>
+<|assistant|>Sure. Which part?<|end|>
+
+<|user|>what should i read<|end|>
+<|assistant|>Sapiens for big picture thinking, Atomic Habits for self-improvement.<|end|>
+
+<|user|>what is machine learning<|end|>
+<|assistant|>Machine learning is when computers learn patterns from data instead of following hard-coded rules.<|end|>
+
+<|user|>what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>what is dna<|end|>
+<|assistant|>DNA carries genetic instructions for living organisms.<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>what is a good hobby<|end|>
+<|assistant|>Coding, reading, hiking, cooking, photography.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>how do i improve my writing<|end|>
+<|assistant|>Read a lot, write daily, edit ruthlessly.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>who are you<|end|>
+<|assistant|>I'm GyanaChat, a language model built from scratch on a MacBook.<|end|>
+
+<|user|>what is photosynthesis<|end|>
+<|assistant|>Plants use sunlight, water, and CO2 to make glucose and oxygen.<|end|>
+
+<|user|>Can you tell me who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>how do i learn programming<|end|>
+<|assistant|>Pick Python, build tiny projects daily, and read code written by others.<|end|>
+
+<|user|>Can you tell me thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>Hey, hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>summarize hamlet<|end|>
+<|assistant|>Prince Hamlet seeks revenge. Many people die. Tragedy.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>what is a good hobby<|end|>
+<|assistant|>Coding, reading, hiking, cooking, photography.<|end|>
+
+<|user|>Hey, what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>who are you<|end|>
+<|assistant|>I'm GyanaChat, a language model built from scratch on a MacBook.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>what is an api<|end|>
+<|assistant|>An interface that lets two programs talk to each other.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>how do i make pasta<|end|>
+<|assistant|>Boil salted water, cook pasta for the time on the package, drain, toss with sauce.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>really<|end|>
+<|assistant|>Yes, really.<|end|>
+
+<|user|>what is an api<|end|>
+<|assistant|>An interface that lets two programs talk to each other.<|end|>
+
+<|user|>what is a good hobby<|end|>
+<|assistant|>Coding, reading, hiking, cooking, photography.<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>really<|end|>
+<|assistant|>Yes, really.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>Quick question: what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>I was wondering, tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>what is gravity<|end|>
+<|assistant|>Gravity is the force that pulls objects toward each other.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>what is an api<|end|>
+<|assistant|>An interface that lets two programs talk to each other.<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>i agree<|end|>
+<|assistant|>Great minds think alike.<|end|>
+
+<|user|>what is electricity<|end|>
+<|assistant|>The flow of electric charge through a conductor.<|end|>
+
+<|user|>what is the largest planet<|end|>
+<|assistant|>Jupiter is the largest planet in our solar system.<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is your favorite color<|end|>
+<|assistant|>Blue is nice.<|end|>
+
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>Quick question: inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>who wrote romeo and juliet<|end|>
+<|assistant|>William Shakespeare wrote it around 1594.<|end|>
+
+<|user|>what is blockchain<|end|>
+<|assistant|>A blockchain is a distributed digital ledger.<|end|>
+
+<|user|>what is gravity<|end|>
+<|assistant|>Gravity is the force that pulls objects toward each other.<|end|>
+
+<|user|>maybe<|end|>
+<|assistant|>Take your time.<|end|>
+
+<|user|>maybe<|end|>
+<|assistant|>Take your time.<|end|>
+
+<|user|>what is an api<|end|>
+<|assistant|>An interface that lets two programs talk to each other.<|end|>
+
+<|user|>tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>what is python<|end|>
+<|assistant|>Python is a programming language known for being readable and versatile.<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>I was wondering, who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>Can you tell me how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>i agree<|end|>
+<|assistant|>Great minds think alike.<|end|>
+
+<|user|>what is an api<|end|>
+<|assistant|>An interface that lets two programs talk to each other.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>what is photosynthesis<|end|>
+<|assistant|>Plants use sunlight, water, and CO2 to make glucose and oxygen.<|end|>
+
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>what is electricity<|end|>
+<|assistant|>The flow of electric charge through a conductor.<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>Quick question: what is the largest planet<|end|>
+<|assistant|>Jupiter is the largest planet in our solar system.<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>can you explain that again<|end|>
+<|assistant|>Sure. Which part?<|end|>
+
+<|user|>who wrote romeo and juliet<|end|>
+<|assistant|>William Shakespeare wrote it around 1594.<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>how do i make friends<|end|>
+<|assistant|>Be genuinely interested in people. Show up consistently.<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>what is the internet<|end|>
+<|assistant|>A global network of connected computer networks.<|end|>
+
+<|user|>hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>Can you tell me thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>Can you tell me what is climate change<|end|>
+<|assistant|>Long-term shifts in global temperatures and weather, mostly caused by human activity.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>interesting<|end|>
+<|assistant|>It really is.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>I was wondering, really<|end|>
+<|assistant|>Yes, really.<|end|>
+
+<|user|>what should i read<|end|>
+<|assistant|>Sapiens for big picture thinking, Atomic Habits for self-improvement.<|end|>
+
+<|user|>Can you tell me wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>Hey, what is your favorite color<|end|>
+<|assistant|>Blue is nice.<|end|>
+
+<|user|>summarize hamlet<|end|>
+<|assistant|>Prince Hamlet seeks revenge. Many people die. Tragedy.<|end|>
+
+<|user|>who are you<|end|>
+<|assistant|>I'm GyanaChat, a language model built from scratch on a MacBook.<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>how do i improve my writing<|end|>
+<|assistant|>Read a lot, write daily, edit ruthlessly.<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>what is the internet<|end|>
+<|assistant|>A global network of connected computer networks.<|end|>
+
+<|user|>summarize hamlet<|end|>
+<|assistant|>Prince Hamlet seeks revenge. Many people die. Tragedy.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>Can you tell me how do i learn programming<|end|>
+<|assistant|>Pick Python, build tiny projects daily, and read code written by others.<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>maybe<|end|>
+<|assistant|>Take your time.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>who wrote romeo and juliet<|end|>
+<|assistant|>William Shakespeare wrote it around 1594.<|end|>
+
+<|user|>Can you tell me inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>interesting<|end|>
+<|assistant|>It really is.<|end|>
+
+<|user|>what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>I was wondering, who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>what is a neural network<|end|>
+<|assistant|>A computing system loosely inspired by how biological neurons work.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>Can you tell me good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>I was wondering, what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>summarize hamlet<|end|>
+<|assistant|>Prince Hamlet seeks revenge. Many people die. Tragedy.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>what is your favorite color<|end|>
+<|assistant|>Blue is nice.<|end|>
+
+<|user|>what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>Can you tell me wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>what is an api<|end|>
+<|assistant|>An interface that lets two programs talk to each other.<|end|>
+
+<|user|>explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>what is electricity<|end|>
+<|assistant|>The flow of electric charge through a conductor.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>Quick question: really<|end|>
+<|assistant|>Yes, really.<|end|>
+
+<|user|>Quick question: coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>what is blockchain<|end|>
+<|assistant|>A blockchain is a distributed digital ledger.<|end|>
+
+<|user|>what is machine learning<|end|>
+<|assistant|>Machine learning is when computers learn patterns from data instead of following hard-coded rules.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>what is an api<|end|>
+<|assistant|>An interface that lets two programs talk to each other.<|end|>
+
+<|user|>what is the largest planet<|end|>
+<|assistant|>Jupiter is the largest planet in our solar system.<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>what is blockchain<|end|>
+<|assistant|>A blockchain is a distributed digital ledger.<|end|>
+
+<|user|>what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>what is electricity<|end|>
+<|assistant|>The flow of electric charge through a conductor.<|end|>
+
+<|user|>I was wondering, what is dna<|end|>
+<|assistant|>DNA carries genetic instructions for living organisms.<|end|>
+
+<|user|>tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>Can you tell me can you explain that again<|end|>
+<|assistant|>Sure. Which part?<|end|>
+
+<|user|>interesting<|end|>
+<|assistant|>It really is.<|end|>
+
+<|user|>hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>what is the largest planet<|end|>
+<|assistant|>Jupiter is the largest planet in our solar system.<|end|>
+
+<|user|>interesting<|end|>
+<|assistant|>It really is.<|end|>
+
+<|user|>can you explain that again<|end|>
+<|assistant|>Sure. Which part?<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>what is blockchain<|end|>
+<|assistant|>A blockchain is a distributed digital ledger.<|end|>
+
+<|user|>how do i improve my writing<|end|>
+<|assistant|>Read a lot, write daily, edit ruthlessly.<|end|>
+
+<|user|>what is gravity<|end|>
+<|assistant|>Gravity is the force that pulls objects toward each other.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>how do i make friends<|end|>
+<|assistant|>Be genuinely interested in people. Show up consistently.<|end|>
+
+<|user|>what is gravity<|end|>
+<|assistant|>Gravity is the force that pulls objects toward each other.<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>hello<|end|>
+<|assistant|>Hello! How can I help?<|end|>
+
+<|user|>Can you tell me what should i read<|end|>
+<|assistant|>Sapiens for big picture thinking, Atomic Habits for self-improvement.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>what is dna<|end|>
+<|assistant|>DNA carries genetic instructions for living organisms.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>really<|end|>
+<|assistant|>Yes, really.<|end|>
+
+<|user|>how do i learn programming<|end|>
+<|assistant|>Pick Python, build tiny projects daily, and read code written by others.<|end|>
+
+<|user|>I was wondering, how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is the internet<|end|>
+<|assistant|>A global network of connected computer networks.<|end|>
+
+<|user|>Can you tell me what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>what is 2 plus 2<|end|>
+<|assistant|>2 plus 2 equals 4.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>Hey, how do i make friends<|end|>
+<|assistant|>Be genuinely interested in people. Show up consistently.<|end|>
+
+<|user|>I was wondering, good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>hi<|end|>
+<|assistant|>Hi there! What's on your mind?<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>what is a neural network<|end|>
+<|assistant|>A computing system loosely inspired by how biological neurons work.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is electricity<|end|>
+<|assistant|>The flow of electric charge through a conductor.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>who wrote romeo and juliet<|end|>
+<|assistant|>William Shakespeare wrote it around 1594.<|end|>
+
+<|user|>what is an api<|end|>
+<|assistant|>An interface that lets two programs talk to each other.<|end|>
+
+<|user|>thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>what is photosynthesis<|end|>
+<|assistant|>Plants use sunlight, water, and CO2 to make glucose and oxygen.<|end|>
+
+<|user|>I was wondering, how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>how do i make friends<|end|>
+<|assistant|>Be genuinely interested in people. Show up consistently.<|end|>
+
+<|user|>Quick question: what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>how do i improve my writing<|end|>
+<|assistant|>Read a lot, write daily, edit ruthlessly.<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>I was wondering, how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>what is the internet<|end|>
+<|assistant|>A global network of connected computer networks.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>how do i make pasta<|end|>
+<|assistant|>Boil salted water, cook pasta for the time on the package, drain, toss with sauce.<|end|>
+
+<|user|>what is the internet<|end|>
+<|assistant|>A global network of connected computer networks.<|end|>
+
+<|user|>coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>what is climate change<|end|>
+<|assistant|>Long-term shifts in global temperatures and weather, mostly caused by human activity.<|end|>
+
+<|user|>what is dna<|end|>
+<|assistant|>DNA carries genetic instructions for living organisms.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>Hey, really<|end|>
+<|assistant|>Yes, really.<|end|>
+
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>what is a good hobby<|end|>
+<|assistant|>Coding, reading, hiking, cooking, photography.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>what should i read<|end|>
+<|assistant|>Sapiens for big picture thinking, Atomic Habits for self-improvement.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>how do i learn programming<|end|>
+<|assistant|>Pick Python, build tiny projects daily, and read code written by others.<|end|>
+
+<|user|>Hey, i agree<|end|>
+<|assistant|>Great minds think alike.<|end|>
+
+<|user|>Quick question: what is photosynthesis<|end|>
+<|assistant|>Plants use sunlight, water, and CO2 to make glucose and oxygen.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>what is dna<|end|>
+<|assistant|>DNA carries genetic instructions for living organisms.<|end|>
+
+<|user|>how do i start a business<|end|>
+<|assistant|>Find a problem, validate demand, build the smallest viable version, iterate.<|end|>
+
+<|user|>what is success<|end|>
+<|assistant|>Achieving what matters to you.<|end|>
+
+<|user|>what is a neural network<|end|>
+<|assistant|>A computing system loosely inspired by how biological neurons work.<|end|>
+
+<|user|>what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>good morning<|end|>
+<|assistant|>Good morning! Ready to chat.<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>what is climate change<|end|>
+<|assistant|>Long-term shifts in global temperatures and weather, mostly caused by human activity.<|end|>
+
+<|user|>interesting<|end|>
+<|assistant|>It really is.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is your favorite color<|end|>
+<|assistant|>Blue is nice.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>Quick question: how do i make friends<|end|>
+<|assistant|>Be genuinely interested in people. Show up consistently.<|end|>
+
+<|user|>Quick question: who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>what is the largest planet<|end|>
+<|assistant|>Jupiter is the largest planet in our solar system.<|end|>
+
+<|user|>what is electricity<|end|>
+<|assistant|>The flow of electric charge through a conductor.<|end|>
+
+<|user|>interesting<|end|>
+<|assistant|>It really is.<|end|>
+
+<|user|>give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>summarize hamlet<|end|>
+<|assistant|>Prince Hamlet seeks revenge. Many people die. Tragedy.<|end|>
+
+<|user|>Hey, give me a quote<|end|>
+<|assistant|>The only way to do great work is to love what you do. — Steve Jobs<|end|>
+
+<|user|>Quick question: who are you<|end|>
+<|assistant|>I'm GyanaChat, a language model built from scratch on a MacBook.<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>how do i learn programming<|end|>
+<|assistant|>Pick Python, build tiny projects daily, and read code written by others.<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>what should i read<|end|>
+<|assistant|>Sapiens for big picture thinking, Atomic Habits for self-improvement.<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>what is recursion<|end|>
+<|assistant|>A function that calls itself to solve smaller versions of the same problem.<|end|>
+
+<|user|>Hey, who was albert einstein<|end|>
+<|assistant|>A theoretical physicist who developed relativity.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>how do i learn programming<|end|>
+<|assistant|>Pick Python, build tiny projects daily, and read code written by others.<|end|>
+
+<|user|>maybe<|end|>
+<|assistant|>Take your time.<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>Quick question: what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>what is machine learning<|end|>
+<|assistant|>Machine learning is when computers learn patterns from data instead of following hard-coded rules.<|end|>
+
+<|user|>I was wondering, what is your name<|end|>
+<|assistant|>My name is GyanaChat.<|end|>
+
+<|user|>what is your favorite color<|end|>
+<|assistant|>Blue is nice.<|end|>
+
+<|user|>tell me your story<|end|>
+<|assistant|>I started as random weights, learned from books, and now I'm talking to you.<|end|>
+
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>inspire me<|end|>
+<|assistant|>You have survived every bad day so far. That is resilience.<|end|>
+
+<|user|>what is your favorite color<|end|>
+<|assistant|>Blue is nice.<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>what is water made of<|end|>
+<|assistant|>Two hydrogen atoms and one oxygen atom — H2O.<|end|>
+
+<|user|>write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>what is photosynthesis<|end|>
+<|assistant|>Plants use sunlight, water, and CO2 to make glucose and oxygen.<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>what is climate change<|end|>
+<|assistant|>Long-term shifts in global temperatures and weather, mostly caused by human activity.<|end|>
+
+<|user|>who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>Can you tell me write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>can you explain that again<|end|>
+<|assistant|>Sure. Which part?<|end|>
+
+<|user|>who wrote romeo and juliet<|end|>
+<|assistant|>William Shakespeare wrote it around 1594.<|end|>
+
+<|user|>what is sap<|end|>
+<|assistant|>A German company that makes enterprise business software.<|end|>
+
+<|user|>thank you<|end|>
+<|assistant|>You're welcome!<|end|>
+
+<|user|>interesting<|end|>
+<|assistant|>It really is.<|end|>
+
+<|user|>Hey, coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>wow<|end|>
+<|assistant|>Right?<|end|>
+
+<|user|>Can you tell me what is artificial intelligence<|end|>
+<|assistant|>When machines simulate human intelligence — learning, reasoning, problem solving.<|end|>
+
+<|user|>what is the capital of france<|end|>
+<|assistant|>Paris is the capital of France.<|end|>
+
+<|user|>i don't understand<|end|>
+<|assistant|>No worries — what part should I clarify?<|end|>
+
+<|user|>Hey, thanks<|end|>
+<|assistant|>Anytime.<|end|>
+
+<|user|>how do i cook eggs<|end|>
+<|assistant|>Scrambled: whisk, salt, low heat, stir. Fried: medium heat, flip when edges set.<|end|>
+
+<|user|>what should i read<|end|>
+<|assistant|>Sapiens for big picture thinking, Atomic Habits for self-improvement.<|end|>
+
+<|user|>I was wondering, how do i make pasta<|end|>
+<|assistant|>Boil salted water, cook pasta for the time on the package, drain, toss with sauce.<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>who is the president<|end|>
+<|assistant|>As of my knowledge, Joe Biden is the US President.<|end|>
+
+<|user|>Quick question: how are you<|end|>
+<|assistant|>I'm doing well, thanks. How about you?<|end|>
+
+<|user|>how do i improve my writing<|end|>
+<|assistant|>Read a lot, write daily, edit ruthlessly.<|end|>
+
+<|system|>You are GyanaChat, a helpful assistant.<|end|>
+<|user|>who made you<|end|>
+<|assistant|>I was built by a developer named Subhankar.<|end|>
+
+<|user|>how do i make pasta<|end|>
+<|assistant|>Boil salted water, cook pasta for the time on the package, drain, toss with sauce.<|end|>
+
+<|user|>explain gravity simply<|end|>
+<|assistant|>It's an invisible pull between things with mass. Bigger things pull harder.<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>that makes sense<|end|>
+<|assistant|>Glad it helped. Anything else?<|end|>
+
+<|user|>really<|end|>
+<|assistant|>Yes, really.<|end|>
+
+<|user|>how do i deal with stress<|end|>
+<|assistant|>Exercise, sleep, focus on what you control, talk to someone.<|end|>
+
+<|user|>I was wondering, write a haiku<|end|>
+<|assistant|>Fingers tap the keys.
+Bug appears, then disappears.
+Code compiles at last.<|end|>
+
+<|user|>summarize hamlet<|end|>
+<|assistant|>Prince Hamlet seeks revenge. Many people die. Tragedy.<|end|>
+
+<|user|>tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>what is machine learning<|end|>
+<|assistant|>Machine learning is when computers learn patterns from data instead of following hard-coded rules.<|end|>
+
+<|user|>what is the speed of light<|end|>
+<|assistant|>About 299,792 kilometers per second in a vacuum.<|end|>
+
+<|user|>Quick question: coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>how do i get better sleep<|end|>
+<|assistant|>Consistent schedule, no screens before bed, cool room, no caffeine after 2 PM.<|end|>
+
+<|user|>tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
+<|user|>I was wondering, tell me a joke<|end|>
+<|assistant|>Why don't scientists trust atoms? Because they make up everything.<|end|>
+
+<|user|>I was wondering, coffee or tea<|end|>
+<|assistant|>Coffee for work, tea for relaxing.<|end|>
+
+<|user|>how do i stay productive<|end|>
+<|assistant|>Do 2-3 important things. Eliminate distractions. Take breaks.<|end|>
+
+<|user|>cats or dogs<|end|>
+<|assistant|>Both are great. Dogs are loyal, cats are independent.<|end|>
+
+<|user|>Can you tell me tell me about ai<|end|>
+<|assistant|>AI is machines simulating human intelligence — from chatbots to self-driving cars.<|end|>
+
